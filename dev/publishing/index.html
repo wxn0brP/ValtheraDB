@@ -1451,6 +1451,7 @@
 <li><strong>Third-party</strong> packages use the author's own scope with the same name, e.g. <code>@example/db-storage-postgres</code>.</li>
 </ul>
 <p>The scope is the only difference; the name structure and versioning rules are identical.</p>
+<p>The <a href="../../ecosystem/create/">Adapter Scaffold</a> fills in the name, keyword, version and repository metadata for you.</p>
 <h2 id="discovery">Discovery</h2>
 <p>Publish with the matching npm keyword so packages are easy to find:</p>
 <table>
@@ -1480,7 +1481,7 @@
 </tbody>
 </table>
 <blockquote>
-<p>Before publishing, run the compliance suite and declare any partial coverage in <code>valthera-e2e/config.json</code> (<code>skip.domains</code>, <code>skip.tests</code>); see <a href="../adapter/">Adapters</a>.</p>
+<p>Before publishing, run the compliance suite with <code>bunx @wxn0brp/db-e2e</code> and declare any partial coverage in <code>valthera-e2e/config.json</code> (<code>skip.domains</code>, <code>skip.tests</code>); performance can be checked with <code>bunx @wxn0brp/db-benchmark</code>. See <a href="../adapter/">Adapters</a>.</p>
 </blockquote>
 <h2 id="plugins">Plugins</h2>
 <p>Plugins use the name <code>db-plugin-&lt;name&gt;</code> and the <code>vdb-plugin</code> keyword. Register them with <code>db.plugin()</code>; see <a href="../plugin/">Writing Plugins</a>.</p>

@@ -1543,6 +1543,10 @@ env var -&gt; <code>def</code> fallback -&gt; <code>./vdb-data/&lt;name&gt;</cod
 </table>
 <h2 id="creating-a-custom-adapter">Creating a Custom Adapter</h2>
 <p>See the <a href="../../dev/adapter/">Adapter Tutorial</a> for a step-by-step guide on building your own storage adapter - CRUD variants A/B/C and the specialized Variant D.</p>
+<p>To skip the boilerplate, scaffold a ready-to-build package with the generator:</p>
+<div class="highlight"><pre><span></span><code>bun<span class="w"> </span>create<span class="w"> </span>@wxn0brp/db-adapter
+</code></pre></div>
+<p>It wires the naming, versioning, build, deploy and compliance-suite setup for the variant you pick. See <a href="../create/">Adapter Scaffold</a>.</p>
 
 
 

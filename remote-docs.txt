@@ -25,6 +25,7 @@ Storage Adapters | ecosystem/adapters
 Extensions | ecosystem/extensions
 Server | ecosystem/server
 CLI | ecosystem/cli
+Create Adapter | ecosystem/create
 Conduit | ecosystem/conduit
 Other Tools | ecosystem/tools
 
