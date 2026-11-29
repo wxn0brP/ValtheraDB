@@ -67,3 +67,11 @@ To use an adapter manually, install the package and create an instance.
 ## Creating a Custom Adapter
 
 See the [Adapter Tutorial](../dev/adapter.md) for a step-by-step guide on building your own storage adapter - CRUD variants A/B/C and the specialized Variant D.
+
+To skip the boilerplate, scaffold a ready-to-build package with the generator:
+
+```bash
+bun create @wxn0brp/db-adapter
+```
+
+It wires the naming, versioning, build, deploy and compliance-suite setup for the variant you pick. See [Adapter Scaffold](./create.md).

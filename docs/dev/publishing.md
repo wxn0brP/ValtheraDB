@@ -19,6 +19,8 @@ The npm scope tells you who maintains the package:
 
 The scope is the only difference; the name structure and versioning rules are identical.
 
+The [Adapter Scaffold](../ecosystem/create.md) fills in the name, keyword, version and repository metadata for you.
+
 ## Discovery
 
 Publish with the matching npm keyword so packages are easy to find:
@@ -29,7 +31,7 @@ Publish with the matching npm keyword so packages are easy to find:
 | Specialized adapter | `vdb-spec` | `@example/db-spec-log` |
 | Plugin | `vdb-plugin` | `@example/db-plugin-audit` |
 
-> Before publishing, run the compliance suite and declare any partial coverage in `valthera-e2e/config.json` (`skip.domains`, `skip.tests`); see [Adapters](./adapter.md).
+> Before publishing, run the compliance suite with `bunx @wxn0brp/db-e2e` and declare any partial coverage in `valthera-e2e/config.json` (`skip.domains`, `skip.tests`); performance can be checked with `bunx @wxn0brp/db-benchmark`. See [Adapters](./adapter.md).
 
 ## Plugins
 

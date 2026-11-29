@@ -59,6 +59,7 @@ In short, if you value flexibility and control over rigid conventions, you'll fe
     *   [Storage Adapters](ecosystem/adapters.md): All supported storage backends with quick-start guides.
     *   [Server](ecosystem/server.md): Deploy your own ValtheraDB HTTP server.
     *   [CLI](ecosystem/cli.md): Command-line tool for database management.
+    *   [Adapter Scaffold](ecosystem/create.md): Generate a ready-to-build storage or specialized adapter package.
     *   [Conduit](ecosystem/conduit.md): Embed ValtheraDB from any language via stdio protocol.
     *   [Extensions](ecosystem/extensions.md): CRDT replication, caching, and file locking.
     *   [Other Tools](ecosystem/tools.md): CLI, benchmark, E2E tests, string query, resolver, and more.

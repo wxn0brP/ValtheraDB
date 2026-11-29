@@ -7,6 +7,22 @@ Adapters fall into two classes:
 - **CRUD adapters** implement the full `AdapterBase` interface and expose ValtheraDB's document API (`add`, `find`, `update`, `remove`, `count`). They are the default contract and are verified end to end by the compliance suite.
 - **Specialized adapters** expose a data model that is not a collection of documents. They still use `AdapterBase` as their boundary, but implement only the operations that map cleanly to their model - often over a fixed shape rather than arbitrary documents - and declare their partial coverage in the compliance suite.
 
+## Scaffold the Package
+
+The [Adapter Scaffold](../ecosystem/create.md) generates a ready-to-build package for any variant, so you start from working conventions instead of copying an existing adapter:
+
+```bash
+bun create @wxn0brp/db-adapter
+```
+
+bunx @wxn0brp/create-db-adapter -v a -n csv
+```
+
+It fills in the package name and keyword, the version derived from the core
+range, and the build, deploy and `valthera-e2e` setup for the chosen variant.
+The rest of this guide explains the contract you implement; the scaffold only
+removes the boilerplate around it.
+
 ## Architecture Overview
 
 ValtheraDB uses a layered adapter architecture:
@@ -211,7 +227,15 @@ The unified document API is a guarantee for CRUD adapters (Variants A, B, C), an
 | **e2e Coverage** | Full | Full | Full (declared skips) | Partial (`skip` config) |
 | **Best For** | JSON, CSV, XML | Custom formats | SQL, NoSQL, APIs | Non-document models |
 
-> Compliance coverage is declared in `valthera-e2e/config.json` under `skip.domains` and `skip.tests`. Any adapter may declare skips, CRUD or specialized; the difference is how much it has to skip.
+## Running the Compliance Suite
+
+`valthera-e2e` runs its predefined tests against any adapter. It uses `./valthera-e2e/index.ts` by default; another adapter path can be passed as the first argument.
+
+```bash
+bunx @wxn0brp/db-e2e
+```
+
+Compliance coverage is declared in `valthera-e2e/config.json` under `skip.domains` and `skip.tests`. Any adapter may declare skips, CRUD or specialized; the difference is how much it has to skip. Options are in the [tool README](https://github.com/wxn0brP/ValtheraDB-e2e#readme).
 
 ## Utility Functions Reference
 
