@@ -1,5 +1,6 @@
 site_name: ValtheraDB Docs
 site_url: https://wxn0brp.github.io/ValtheraDB
+site_description: Yet another database. Modular, embedded, and under your control.
 repo_url: https://github.com/wxn0brP/ValtheraDB
 
 theme:

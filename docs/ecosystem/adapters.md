@@ -53,10 +53,10 @@ To use an adapter manually, install the package and create an instance.
 | mariadb | MariaDB / MySQL via `mariadb`, `mysql2`, or Bun SQL | `bun add @wxn0brp/db-storage-mariadb mariadb` | [GitHub](https://github.com/wxn0brP/ValtheraDB-storage-mariadb) |
 | mongodb | MongoDB | `bun add @wxn0brp/db-storage-mongodb` | [GitHub](https://github.com/wxn0brP/ValtheraDB-storage-mongodb) |
 | bin | Single binary file (msgpack) | `bun add @wxn0brp/db-storage-bin` | [GitHub](https://github.com/wxn0brP/ValtheraDB-storage-bin) |
-| dir-c | Native C via bun:ffi (Linux) | Manual installation (see repo) | [GitHub](https://github.com/wxn0brP/ValtheraDB-c-engine) |
+| dir-c | Native C via bun:ffi (Linux) | Manual installation (see repo) | [GitHub](https://github.com/wxn0brP/ValtheraDB-storage-dir-c) |
 | csv | CSV files | `bun add @wxn0brp/db-storage-csv` | [GitHub](https://github.com/wxn0brP/ValtheraDB-storage-csv) |
 | web-storage | Browser localStorage/sessionStorage/IndexedDB | `bun add @wxn0brp/db-storage-web` | [GitHub](https://github.com/wxn0brP/ValtheraDB-storage-web) |
-| length | Fixed-length binary records | `bun add github:wxn0brP/ValtheraDB-storage-length#dist` | [GitHub](https://github.com/wxn0brP/ValtheraDB-storage-length) |
+| length | Fixed-length binary records | `bun add @wxn0brp/db-storage-length` | [GitHub](https://github.com/wxn0brP/ValtheraDB-storage-length) |
 | crypt | AES-256-GCM encrypted | `bun add github:wxn0brP/ValtheraDB-storage-crypt#dist` | [GitHub](https://github.com/wxn0brP/ValtheraDB-storage-crypt) |
 | rocks | RocksDB key-value | `bun add github:wxn0brP/ValtheraDB-storage-rocks#dist` | [GitHub](https://github.com/wxn0brP/ValtheraDB-storage-rocks) |
 | accdb | MS Access via ODBC | `bun add github:wxn0brP/ValtheraDB-storage-accdb#dist` | [GitHub](https://github.com/wxn0brP/ValtheraDB-storage-accdb) |

@@ -4,6 +4,8 @@
 [![License](https://img.shields.io/npm/l/@wxn0brp/db)](./LICENSE)
 [![Downloads](https://img.shields.io/npm/dm/@wxn0brp/db)](https://www.npmjs.com/package/@wxn0brp/db)
 
+*Yet another database. Storage-agnostic by design.*
+
 **Welcome to ValtheraDB - a modular, embedded database for developers who want to build their perfect data layer. With a familiar API and full flexibility, ValtheraDB gives you control over your data storage.** 
 
 ## Installation

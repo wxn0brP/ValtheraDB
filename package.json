@@ -1,7 +1,7 @@
 {
     "name": "@wxn0brp/db",
     "version": "0.130.0",
-    "description": "A modular, embedded database for developers who want control over their data storage.",
+    "description": "Yet another database. Modular, embedded, and built for developers who want control over their data storage.",
     "main": "dist/index.js",
     "types": "dist/index.d.ts",
     "author": "wxn0brP",
